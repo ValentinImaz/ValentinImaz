@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Valentín 👋
 
-<!--
-**ValentinImaz/ValentinImaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year Commercial Software Engineering student, focused on Software Design and Architecture.  
+I'm passionate about continuous learning and building a strong foundation in software development and technology.
 
-Here are some ideas to get you started:
+## 🚀 What I'm currently working on
+- Academic and personal projects using **Java** and **Object-Oriented Programming**
+- Strengthening my knowledge in **software design principles** and **architecture**
+- Learning more about **operating systems**, **cybersecurity**, and low-level concepts
+- Working in team-based projects using **Agile methodologies (Scrum)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools & Technologies
+- **Languages:** Java
+- **Concepts:** OOP, software design
+- **Databases:** Relational databases (MySQL, SQL Server)  
+- **Environments:** Linux  / Windows
+- **Methodologies:** Agile / Scrum  
+- **Tools:** Git, GitHub
+
+## ⚡ Fun facts
+- I have **4 cats** 🐱
+- I enjoy **working out** and staying active
+- I'm a big **football fan** ⚽
+- I like **reading** and **playing video games** 🎮
+
+I'm always open to learning, collaborating, and connecting with people who share an interest in software engineering, systems, and security.
