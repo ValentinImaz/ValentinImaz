@@ -18,7 +18,7 @@ I'm passionate about continuous learning and building a strong foundation in sof
 - **Tools:** Git, GitHub
 
 ## ⚡ Fun facts
-- I have **4 cats** 🐱
+- I have **3 cats** 🐱
 - I enjoy **working out** and staying active
 - I'm a big **football fan** ⚽
 - I like **reading** and **playing video games** 🎮
